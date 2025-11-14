@@ -1,0 +1,15 @@
+h1 {
+    color: blue;
+    background-color: rgb(0, 81, 255);
+}
+.first-para {
+    color: blueviolet;
+}
+.second-para {
+    color: chocolate;
+    background-color: gold;
+}
+.third-para {
+    color: black;
+    background-color: lightgreen;
+}
